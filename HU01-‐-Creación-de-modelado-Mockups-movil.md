@@ -5,7 +5,8 @@
 | Nombre                  | Creación de modelado mockup móvil.          | 
 | Descripción             | Realizar el modelado de la pagina principal del traductor para que pueda ser aprobado por el supervisor del diseño 
 | Criterios de aceptación |  1.- Debe tener los logos estandarizados del SENA y SENOBA .<br> 2.- Debe tener un cuadro de texto y otro editable donde se van a escribir las palabras a traducir.<br>3.- Debe distinguirse con una etiqueta cual es el idioma que se escribe en el edit text y el idioma al cual se va a traducir.| 
-| Mockups                 |![paginaPrincipal](https://github.com/user-attachments/assets/4536a513-6c33-41ac-872a-c4349b56986f)
+| Mockups                 |![PaginaPrinciaplWithLogo](https://github.com/user-attachments/assets/a59cba98-3017-49cb-a398-8a1aff210cdb)
+
 | 
 | Autor                   | Oscar Manco Racines                 | 
 
