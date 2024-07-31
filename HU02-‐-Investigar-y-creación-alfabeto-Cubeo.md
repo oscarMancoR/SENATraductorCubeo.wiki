@@ -5,7 +5,7 @@
 | Nombre                  | Investigar y creación alfabeto Cubeo.          | 
 | Descripción             | Crear todas las letras del abecedario del idioma cubeo para realizar la creacion del teclado cubeo y principio del diccionario. 
 | Criterios de aceptación |  1.-Todas las letras del abecedario CUBEO deben estar creadas en formato PNG  .<br> 2.- Las letras deben estar vectorizadas .<br>.| 
-| Mockups                 || 
+| Archivo                 |[LETRAS VECTORIZADAS.zip](https://github.com/user-attachments/files/16446497/LETRAS.VECTORIZADAS.zip)|
 | Autor                   | Yordy Neira                | 
 
 
