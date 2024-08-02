@@ -3,7 +3,7 @@
 | Identificador           | HU04                   | 
 |-------------------------|--------------------------------| 
 | Nombre                  | Creación De Splash          | 
-| Descripción             | Quiero realizar una imagen de entrada a la aplicación CubeoTrasnlate para poder mostrar los logos institucionales de la institución que promueve esta aplicación 
+| Descripción             | Quiero realizar una imagen de entrada a la aplicación CubeoTranslate para poder mostrar los logos institucionales de la institución que promueve esta aplicación 
 | Criterios de aceptación |  1.- Debe tener los colores institucionales.<br> 2.- Debe tener los logos institucionales.<br>3.- debe durar 3 segundos el splash 
 | Mockups                 || 
 | Autor                   | Oscar Manco                 | 
