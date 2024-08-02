@@ -5,6 +5,7 @@
 |-|-|
 | Oscar Ivan Manco Racines | omracines@gmail.com |
 | Yordy Neira |yorneira601@gmail.com|
+| Felipe Cortes |escortesl@sena.edu.co|
 
 
 ## Acuerdos: 
