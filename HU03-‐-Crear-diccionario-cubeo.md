@@ -5,7 +5,7 @@
 | Nombre                  | Creación De diccionario Cubeo          | 
 | Descripción             | Quiero realizar un diccionario de una gran mayoria de palabras traducidas de español a cubeo para poder almacenar en base de datos la informacion de la aplicacion 
 | Criterios de aceptación |  1.- Debe estar organizado en orden alfabetico.<br> 2.- Debe tener por lo menos 1000 palabras.<br>3.- cada palabra debe tener dos adejetivos
-| Mockups                 || 
+| Mockups                |[CONSOLIDADO PALABRAS.xlsx]https://github.com/user-attachments/files/16999605/CONSOLIDADO.PALABRAS.xlsx)| 
 | Autor                   | Yordy Neira                 | 
 
 
